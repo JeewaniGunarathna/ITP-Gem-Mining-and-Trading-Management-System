@@ -1,0 +1,136 @@
+
+  /*.update-supplier-container {
+    display: flex;
+    height: 100vh; 
+  }
+  
+  
+  
+  .formcontainer {
+    flex: 1; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    background-color: #fff; 
+  }
+  
+  form {
+    width: 100%;
+    max-width: 500px; 
+    padding: 20px;
+    background-color: #f9f9f9; 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+   
+  }
+  
+  form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333; 
+  }
+  
+  form div {
+    margin-bottom: 15px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555; 
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  input:focus {
+    border-color: #007bff; 
+    outline: none;
+  }
+  
+  .update-supplier-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  button:hover {
+    background-color: #0056b3; 
+  }
+  */
+  /* Update Supplier Container */
+.update-supplier-container {
+  display: flex;
+  margin-left: 220px; /* Sidebar width + padding */
+  padding: 80px;
+}
+
+/* Form Container */
+.formcontainer {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.formcontainer h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+.formcontainer label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.formcontainer input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.formcontainer input:focus {
+  border-color: #2ecc71;
+  outline: none;
+}
+
+/* Update Supplier Button */
+.update-supplier-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #1a1375; /* Blue color for update button */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-bottom: 3px;
+}
+
+.update-supplier-btn:hover {
+  background-color: #2E25A8; /* Darker blue on hover */
+}

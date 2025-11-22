@@ -1,0 +1,126 @@
+/* miningproject.css */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4faff;
+}
+
+.create-project-container {
+  max-width: 800px;
+  background-color: #ffffff;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 179, 255, 0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #00b3ff;
+}
+
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.project-input,
+.project-textarea {
+  padding: 0.75rem 1rem;
+  border: 1px solid #dbe5f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  background-color: #f8faff;
+  outline: none;
+}
+
+.project-input:focus,
+.project-textarea:focus {
+  border-color: #00b3ff;
+  box-shadow: 0 0 0 2px rgba(0, 179, 255, 0.2);
+}
+
+.project-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.land-selection {
+  margin-top: 1.5rem;
+}
+
+.land-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.land-table th,
+.land-table td {
+  border: 1px solid #e0e0e0;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.land-table th {
+  background-color: #e7f7ff;
+  color: #0077b6;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-submit {
+  padding: 0.6rem 1.4rem;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #00b3ff;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #0095cc;
+}
+
+.btn-secondary {
+  background-color: #f0f0f0;
+  color: #333333;
+}
+
+.btn-secondary:hover {
+  background-color: #d8d8d8;
+}
+
+.btn-submit {
+  margin-top: 1.5rem;
+  background-color: #0077b6;
+  color: #ffffff;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  background-color: #005f94;
+}
+
+.success-msg {
+  color: #28a745;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.error-msg {
+  color: #dc3545;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.selected-land ul {
+  list-style-type: none;
+  padding: 0;
+}

@@ -1,0 +1,67 @@
+/* General Page Styling */
+.admin-login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+  }
+  
+  /* Login Box */
+  .admin-login-box {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+  }
+  
+  .admin-login-box h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+  }
+  
+  /* Error Message */
+  .admin-login-error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  /* Input Fields */
+  .admin-login-input-group {
+    margin-bottom: 1rem;
+  }
+  
+  .admin-login-input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s ease-in-out;
+  }
+  
+  .admin-login-input-group input:focus {
+    border-color: #6a11cb;
+  }
+  
+  /* Submit Button */
+  .admin-login-button {
+    background-color: #6a11cb;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+  }
+  
+  .admin-login-button:hover {
+    background-color: #4a079f;
+  }
+  

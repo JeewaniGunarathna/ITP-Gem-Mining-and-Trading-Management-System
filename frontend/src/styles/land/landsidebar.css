@@ -1,0 +1,288 @@
+/* Base styles */
+:root {
+  --sidebar-bg: #2a2356;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #3a3166;
+  --sidebar-active: #4a4176;
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 80px; /* Increased from 70px to 80px */
+  --content-bg: #f5f5f7;
+  --transition-speed: 0.3s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Dashboard container */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar styles */
+.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  transition: width var(--transition-speed) ease;
+  overflow-x: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Ensure full height */
+  position: fixed; /* Keep sidebar fixed */
+  left: 0;
+  top: 0;
+  z-index: 1000;
+}
+
+.sidebar.collapsed {
+  width: var(--sidebar-collapsed-width);
+}
+
+/* Logo area */
+.logo-container {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--sidebar-text);
+  flex-grow: 1;
+  transition: opacity var(--transition-speed);
+}
+
+.sidebar.collapsed .logo {
+  opacity: 0;
+  display: none;
+}
+
+/* When collapsed, show only the logo initials */
+.logo-icon {
+  display: none;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--sidebar-text);
+}
+
+.sidebar.collapsed .logo-icon {
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: var(--sidebar-text);
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.toggle-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Profile section */
+.profile {
+  padding: 1.5rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: padding var(--transition-speed);
+}
+
+.sidebar.collapsed .profile {
+  padding: 1rem 0;
+}
+
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  transition: width var(--transition-speed), height var(--transition-speed);
+}
+
+.sidebar.collapsed .profile-img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0.5rem;
+}
+
+.profile h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  transition: opacity var(--transition-speed);
+}
+
+.profile p {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  transition: opacity var(--transition-speed);
+}
+
+.sidebar.collapsed .profile h2,
+.sidebar.collapsed .profile p {
+  opacity: 0;
+  height: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Navigation */
+nav {
+  flex-grow: 1;
+  padding: 1rem 0;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem 0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+nav ul li:hover {
+  background-color: var(--sidebar-hover);
+}
+
+nav ul li.active {
+  background-color: var(--sidebar-active);
+  border-left: 4px solid white;
+}
+
+.nav-icon {
+  margin-right: 1rem;
+  font-size: 1.2rem;
+  min-width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar.collapsed .nav-icon {
+  margin-right: 0;
+  margin-left: 0;
+  width: 100%;
+  justify-content: center;
+  font-size: 1.4rem; /* Larger icons when collapsed */
+}
+
+.nav-text {
+  transition: opacity var(--transition-speed);
+}
+
+.sidebar.collapsed .nav-text {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+/* Content area */
+.content {
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: var(--content-bg);
+  transition: margin-left var(--transition-speed);
+  margin-left: var(--sidebar-width);
+}
+
+.sidebar.collapsed ~ .content {
+  margin-left: var(--sidebar-collapsed-width);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    z-index: 100;
+    height: 100%;
+    transform: translateX(0);
+    transition: transform var(--transition-speed);
+  }
+
+  .sidebar.collapsed {
+    transform: translateX(calc(-1 * var(--sidebar-width) + var(--sidebar-collapsed-width)));
+  }
+
+  .content {
+    margin-left: var(--sidebar-collapsed-width);
+    width: 100%;
+  }
+}
+
+/* Tooltip for collapsed sidebar */
+.sidebar-tooltip {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+/* Ensure icons are centered when collapsed */
+.sidebar.collapsed nav ul li {
+  padding: 0.75rem 0;
+  justify-content: center;
+}
+
+/* Add active indicator for collapsed sidebar */
+.sidebar.collapsed nav ul li.active {
+  border-left: none;
+  position: relative;
+}
+
+.sidebar.collapsed nav ul li.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background-color: white;
+}
+
+/* Add tooltip functionality for collapsed sidebar */
+.sidebar.collapsed nav ul li {
+  position: relative;
+}
+
+/* Optional: Add a subtle hover effect for the icons in collapsed mode */
+.sidebar.collapsed .nav-icon svg {
+  transition: transform 0.2s ease;
+}
+
+.sidebar.collapsed nav ul li:hover .nav-icon svg {
+  transform: scale(1.2);
+}

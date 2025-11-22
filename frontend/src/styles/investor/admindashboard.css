@@ -1,0 +1,123 @@
+/* General Container */
+.investor-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 20px;
+  }
+  
+  /* Title */
+  .investor-title {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Table Styling */
+  .investor-table-wrapper {
+    width: 100%;
+    max-width: 900px;
+    overflow-x: auto;
+  }
+  
+  .investor-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .investor-table th,
+  .investor-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+  }
+  
+  .investor-table th {
+    background: #6a11cb;
+    color: white;
+  }
+  
+  .investor-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  /* Delete Button */
+  .investor-delete-btn {
+    background-color: #dc3545;
+    color: white;
+    font-size: 14px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .investor-delete-btn:hover {
+    background-color: #a71d2a;
+  }
+  .investor-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  /*edit btn*/
+  .investor-edit-btn {
+    background-color: #15921b;
+    color: white;
+    font-size: 14px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+  } 
+  .investor-edit-btn:hover {
+    background-color: #0e5f14;
+  }
+
+  /* Header and PDF Download Button Styles */
+  .investor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 20px;
+    padding: 0 10px;
+  }
+
+  .pdf-download-btn {
+    background-color: #6a11cb;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .pdf-download-btn:hover {
+    background-color: #5a0db3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .pdf-download-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }

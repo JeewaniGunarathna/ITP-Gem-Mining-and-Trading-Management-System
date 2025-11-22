@@ -1,0 +1,124 @@
+/* styles.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Add Supplier Container */
+.add-supplier-container {
+  display: flex;
+  margin-left: 220px; /* Sidebar width + padding */
+  padding: 80px;
+  justify-content: center; /* Center the form horizontally */
+  align-items: flex-start; /* Align form to the top of the container */
+}
+
+/* Form Container */
+.formcontainer {
+  width: 100%;
+  max-width: 400px; /* Reduced maximum width for the form */
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.formcontainer h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+.formcontainer label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.formcontainer input {
+  width: calc(100% - 22px); /* Adjust for padding and border */
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box; /* Ensure padding and border are inside the element's width */
+}
+
+.formcontainer input:focus {
+  border-color: #2ecc71;
+  outline: none;
+}
+
+/* Button Group 
+.button-group {
+  display: flex;
+  gap: 10px; 
+  margin-top: 20px;
+  justify-content: center; 
+}*/
+
+.add-supplier-btn,
+.go-back-btn-supplier {
+  
+  padding: 10px 15px;
+  background-color: #1a1375; /* Default for Add Supplier */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%; /* or try 200px for fixed width */
+  margin: 0 auto; /* Center horizontally */
+  display: block; /* Needed to apply margin:auto */
+ 
+  justify-content: center;
+  
+   /* Adjust width based on content */
+}
+
+.add-supplier-btn:hover {
+  background-color: #2E25A8;
+}
+
+.go-back-btn-supplier {
+ 
+  background-color: #be8b1d; /* Style for Go Back button */
+ margin-top: 3px;
+ width: 100%;
+}
+
+.go-back-btn-supplier:hover {
+  background-color: #c7aa3f;
+}
+
+/* Footer Styles */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2d2d2d;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+footer a {
+  color: #2ecc71;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,179 @@
+
+  /* Machine Details Page Layout */
+.machine-details-container {
+  display: flex;
+  width: 100%;
+}
+
+.content3 {
+  margin-left: 220px; /* Space for sidebar */
+  padding: 80px;
+  width: calc(100% - 220px);
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* Title Styles */
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Top Controls (Add Button) 
+.top-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+  
+  justify-content: space-between;
+}*/
+.top-controls {
+  display: flex;
+  justify-content: flex-end; /* Align all buttons to the right */
+  align-items: center;
+  gap: 10px; /* Space between buttons */
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+.right-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.add-button button {
+  background-color: #1a1375;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.add-button button:hover {
+  background-color: #686bcf;
+}
+
+/* Table Container */
+.table-container {
+  background-color: #d3d3d3;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+/* DataTable Styles */
+.react-data-table {
+  width: 100%;
+  border-radius: 5px;
+  background-color: white;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+}
+
+
+
+*/
+/* Button Container */
+/* Button Container */
+.button-container {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  align-items: center; /* Center buttons */
+  gap: 10px; /* Reduced space between buttons */
+}
+
+/* General Button Styles */
+.edit-btn2, .delete-btn2, .view-btn2 {
+  width: 60px; /* Reduce width */
+  height: 32px; /* Reduce height */
+  padding: 6px;
+  border: none;
+  border-radius: 4px; /* Slightly smaller radius */
+  cursor: pointer;
+  font-size: 12px; /* Reduce font size */
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+  margin: 2px;
+  
+}
+
+/* Edit Button */
+.edit-btn2 {
+  background: #f39c12;
+  color: white;
+}
+
+.edit-btn2:hover {
+  background: #d68910;
+  transform: scale(1.03); /* Smaller scaling effect */
+}
+
+/* View Button */
+.view-btn2 {
+  background: #047b52;
+  color: white;
+}
+
+.view-btn2:hover {
+  background: #20c377;
+  transform: scale(1.03);
+}
+
+/* Delete Button */
+.delete-btn2 {
+  background: #e74c3c;
+  color: white;
+}
+
+.delete-btn2:hover {
+  background: #c0392b;
+  transform: scale(1.03);
+}
+
+  
+  
+  
+  
+
+/* Search Bar Styles (Positioned Left) */
+.search-bar-container {
+  display: flex;
+  justify-content: flex-start;
+  margin-right: 10px;
+}
+
+.search-input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 260px;
+}
+/* Download Button */
+.download-button button {
+  background-color: #1a1375; /* Purple background */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease-in-out;
+  width: auto; /* Ensures it's not constrained */
+  min-width: 150px; /* Set a minimum width to keep the button consistent */
+  
+}
+
+/* Download Button Hover Effect */
+.download-button button:hover {
+  background-color: #686bcf; /* Lighter purple on hover */
+}
+

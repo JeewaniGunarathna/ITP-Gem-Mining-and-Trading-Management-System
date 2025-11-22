@@ -1,0 +1,163 @@
+/* Base Tailwind directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 37, 99, 235; /* Blue-600 */
+  --primary-foreground: 255, 255, 255;
+  --background: 249, 250, 251; /* Gray-50 */
+  --foreground: 17, 24, 39; /* Gray-900 */
+  --muted: 243, 244, 246; /* Gray-100 */
+  --muted-foreground: 107, 114, 128; /* Gray-500 */
+  --border: 229, 231, 235; /* Gray-200 */
+  --input: 229, 231, 235; /* Gray-200 */
+  --ring: 37, 99, 235; /* Blue-600 */
+  --radius: 0.5rem;
+}
+
+.dark {
+  --primary: 37, 99, 235; /* Blue-600 */
+  --primary-foreground: 255, 255, 255;
+  --background: 17, 24, 39; /* Gray-900 */
+  --foreground: 249, 250, 251; /* Gray-50 */
+  --muted: 31, 41, 55; /* Gray-800 */
+  --muted-foreground: 156, 163, 175; /* Gray-400 */
+  --border: 55, 65, 81; /* Gray-700 */
+  --input: 55, 65, 81; /* Gray-700 */
+  --ring: 37, 99, 235; /* Blue-600 */
+}
+
+/* Utility classes */
+.bg-primary {
+  background-color: rgb(var(--primary));
+}
+
+.bg-primary\/10 {
+  background-color: rgba(var(--primary), 0.1);
+}
+
+.bg-primary\/90 {
+  background-color: rgba(var(--primary), 0.9);
+}
+
+.text-primary {
+  color: rgb(var(--primary));
+}
+
+.ring-primary\/50 {
+  --tw-ring-color: rgba(var(--primary), 0.5);
+}
+
+.border-primary\/50 {
+  border-color: rgba(var(--primary), 0.5);
+}
+
+.hover\:bg-primary\/90:hover {
+  background-color: rgba(var(--primary), 0.9);
+}
+
+.hover\:text-primary:hover {
+  color: rgb(var(--primary));
+}
+
+.hover\:bg-primary\/10:hover {
+  background-color: rgba(var(--primary), 0.1);
+}
+
+.pl-13 {
+  padding-left: 3.25rem;
+}
+
+/* Custom styles for react-select */
+.react-select-container .react-select__control {
+  background-color: white;
+  border: 1px solid rgb(var(--border));
+  border-radius: var(--radius);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.react-select-container .react-select__control:hover {
+  border-color: rgba(var(--primary), 0.5);
+}
+
+.react-select-container .react-select__control--is-focused {
+  border-color: rgb(var(--primary));
+  box-shadow: 0 0 0 2px rgba(var(--primary), 0.2);
+}
+
+.react-select-container .react-select__menu {
+  background-color: white;
+  border: 1px solid rgb(var(--border));
+  border-radius: var(--radius);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  margin-top: 0.25rem;
+  z-index: 50;
+}
+
+.react-select-container .react-select__option {
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+}
+
+.react-select-container .react-select__option--is-focused {
+  background-color: rgba(var(--muted));
+}
+
+.react-select-container .react-select__option--is-selected {
+  background-color: rgb(var(--primary));
+  color: rgb(var(--primary-foreground));
+}
+
+.react-select-container .react-select__placeholder {
+  color: rgba(var(--muted-foreground), 0.8);
+}
+
+/* Animation for loading spinner */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Transition utilities */
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow,
+    transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Group hover utilities */
+.group:hover .group-hover\:opacity-100 {
+  opacity: 1;
+}
+
+/* Disabled button styles */
+.disabled\:opacity-50:disabled {
+  opacity: 0.5;
+}
+
+.disabled\:cursor-not-allowed:disabled {
+  cursor: not-allowed;
+}

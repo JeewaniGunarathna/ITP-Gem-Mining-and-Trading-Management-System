@@ -1,0 +1,77 @@
+/* General Page Styling */
+.get-started-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, rgba(30, 21, 74, 0.97), rgba(45, 34, 107, 0.97));
+  }
+  
+  /* Centered Card Box */
+  .get-started-box {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 380px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .get-started-box:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Title Styling */
+  .get-started-box h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgba(30, 21, 74, 0.97);
+  }
+  
+  .get-started-box h1 span {
+    color: rgba(45, 34, 107, 0.97);
+  }
+  
+  /* Description Styling */
+  .get-started-box p {
+    font-size: 16px;
+    color: #555;
+    margin: 10px 0 20px;
+  }
+  
+  /* Button Styling */
+  .get-started-btn {
+    display: inline-block;
+    background: rgba(30, 21, 74, 0.97);
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .get-started-btn:hover {
+    background: rgba(45, 34, 107, 0.97);
+  }
+  
+  /* Sign-in Link */
+  .signin-text {
+    font-size: 14px;
+    color: #777;
+    margin-top: 15px;
+  }
+  
+  .signin-link {
+    color: rgba(30, 21, 74, 0.97);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .signin-link:hover {
+    color: rgba(45, 34, 107, 0.97);
+    text-decoration: underline;
+  }
+  

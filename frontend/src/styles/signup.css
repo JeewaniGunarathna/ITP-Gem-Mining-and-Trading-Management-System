@@ -1,0 +1,125 @@
+/* General Page Styling */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: white;
+  padding: 20px;
+}
+
+/* Centered Form Box */
+.signup-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  width: 700px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.signup-box:hover {
+  transform: scale(1.02);
+}
+
+/* Title Styling */
+.signup-box h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: rgba(30, 21, 74, 0.97);
+}
+
+.signup-box h1 span {
+  color: rgba(45, 34, 107, 0.97);
+}
+
+/* Description Styling */
+.signup-box p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Flex row for input groups */
+.input-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Input Group */
+.input-group {
+  flex: 1;
+  min-width: 48%;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s ease-in-out;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border: 1px solid rgba(45, 34, 107, 0.97);
+  outline: none;
+}
+
+/* Checkbox group styling */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Signup Button */
+.signup-btn {
+  display: block;
+  width: 100%;
+  background: rgba(30, 21, 74, 0.97);
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.signup-btn:hover {
+  background: rgba(45, 34, 107, 0.97);
+}
+
+/* Sign-in Link */
+.signin-text {
+  font-size: 14px;
+  color: #777;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.signin-link {
+  color: rgba(30, 21, 74, 0.97);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+.signin-link:hover {
+  color: rgba(45, 34, 107, 0.97);
+  text-decoration: underline;
+}

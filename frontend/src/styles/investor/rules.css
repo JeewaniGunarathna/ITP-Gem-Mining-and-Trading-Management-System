@@ -1,0 +1,63 @@
+/* Investor Rules Styling */
+.investor-rules-section {
+    padding: 20px;
+    margin-top: 20px;
+  }
+  
+  .investor-rules-container {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .rules-title {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e7e7e7;
+    padding-bottom: 15px;
+  }
+  
+  .rule-category {
+    margin-bottom: 20px;
+  }
+  
+  .rule-category h4 {
+    font-size: 1.3rem;
+    color: #3498db;
+    margin-bottom: 12px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #e7e7e7;
+  }
+  
+  .rule-category ul {
+    list-style-type: none;
+    padding-left: 10px;
+  }
+  
+  .rule-category li {
+    padding: 8px 0;
+    font-size: 1rem;
+    color: #2c3e50;
+  }
+  
+  /* Make it responsive */
+  @media (max-width: 768px) {
+    .investor-rules-container {
+      padding: 15px;
+    }
+    
+    .rules-title {
+      font-size: 1.5rem;
+    }
+    
+    .rule-category h4 {
+      font-size: 1.1rem;
+    }
+    
+    .rule-category li {
+      font-size: 0.9rem;
+    }
+  }

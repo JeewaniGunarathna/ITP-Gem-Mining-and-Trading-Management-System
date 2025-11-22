@@ -1,0 +1,106 @@
+/* General Page Styling */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: white;
+    padding: 20px;
+}
+
+/* Centered Login Box */
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 380px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.login-box:hover {
+    transform: scale(1.05);
+}
+
+/* Title Styling */
+.login-box h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgba(30, 21, 74, 0.97);
+}
+
+.login-box h2 span {
+    color: rgba(45, 34, 107, 0.97);
+}
+
+/* Input Group */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.3s ease-in-out;
+}
+
+.input-group input:focus {
+    border: 1px solid rgba(45, 34, 107, 0.97);
+    outline: none;
+}
+
+/* Error Message */
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Login Button */
+.login-btn {
+    display: block;
+    width: 100%;
+    background: rgba(30, 21, 74, 0.97);
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.login-btn:hover {
+    background: rgba(45, 34, 107, 0.97);
+}
+
+/* Sign-up Link */
+.signup-text {
+    font-size: 14px;
+    color: #777;
+    margin-top: 15px;
+}
+
+.signup-link {
+    color: rgba(30, 21, 74, 0.97);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.signup-link:hover {
+    color: rgba(45, 34, 107, 0.97);
+    text-decoration: underline;
+}
